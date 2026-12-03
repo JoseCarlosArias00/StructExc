@@ -26,8 +26,7 @@ func main() {
 			ZipCode: 12345,
 		},
 	}
-	alexPointer := &alex
-	alexPointer.updateName("Smith")
+	alex.updateName("Smith")
 	alex.print()
 }
 func (pointerToPerson *Person) updateName(newFirstName string) {
